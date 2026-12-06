@@ -1,6 +1,6 @@
 # Audio & Podcast Production — ZeroShot Writing Lenses (20)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/audio-and-podcast-production)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/audio-podcast-production)
 
 Install the local `zs` CLI (no npm required):
 ```bash

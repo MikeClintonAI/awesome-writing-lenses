@@ -1,6 +1,6 @@
 # Outdoors & Recreation — ZeroShot Writing Lenses (25)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/outdoors-and-recreation)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/outdoors-recreation)
 
 Install the local `zs` CLI (no npm required):
 ```bash

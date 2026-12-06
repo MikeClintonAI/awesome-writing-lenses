@@ -1,6 +1,6 @@
 # Personal Finance & Tax — ZeroShot Writing Lenses (15)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/personal-finance-and-tax)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/personal-finance-tax)
 
 Install the local `zs` CLI (no npm required):
 ```bash

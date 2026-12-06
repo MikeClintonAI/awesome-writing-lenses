@@ -1,6 +1,6 @@
 # Crisis Management & PR — ZeroShot Writing Lenses (15)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/crisis-management-and-pr)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/crisis-management-pr)
 
 Install the local `zs` CLI (no npm required):
 ```bash

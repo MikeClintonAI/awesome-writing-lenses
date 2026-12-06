@@ -1,6 +1,6 @@
 # Freelance & Solopreneur — ZeroShot Writing Lenses (25)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/freelance-and-solopreneur)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/freelance-solopreneur)
 
 Install the local `zs` CLI (no npm required):
 ```bash

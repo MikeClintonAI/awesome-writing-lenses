@@ -1,6 +1,6 @@
 # Video & Streaming — ZeroShot Writing Lenses (20)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/video-and-streaming)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/video-streaming)
 
 Install the local `zs` CLI (no npm required):
 ```bash

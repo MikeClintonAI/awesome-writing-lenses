@@ -1,6 +1,6 @@
 # Consulting & Strategy — ZeroShot Writing Lenses (20)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/consulting-and-strategy)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/consulting-strategy)
 
 Install the local `zs` CLI (no npm required):
 ```bash

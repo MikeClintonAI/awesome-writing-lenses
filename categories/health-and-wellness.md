@@ -1,6 +1,6 @@
 # Health & Wellness — ZeroShot Writing Lenses (10)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/health-and-wellness)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/health-wellness)
 
 Install the local `zs` CLI (no npm required):
 ```bash

@@ -1,6 +1,6 @@
 # Fashion & Apparel — ZeroShot Writing Lenses (15)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/fashion-and-apparel)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/fashion-apparel)
 
 Install the local `zs` CLI (no npm required):
 ```bash

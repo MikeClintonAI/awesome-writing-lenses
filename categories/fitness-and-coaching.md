@@ -1,6 +1,6 @@
 # Fitness & Coaching — ZeroShot Writing Lenses (20)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/fitness-and-coaching)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/fitness-coaching)
 
 Install the local `zs` CLI (no npm required):
 ```bash

@@ -1,6 +1,6 @@
 # Veterinary & Pet Care — ZeroShot Writing Lenses (15)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/veterinary-and-pet-care)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/veterinary-pet-care)
 
 Install the local `zs` CLI (no npm required):
 ```bash

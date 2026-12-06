@@ -1,6 +1,6 @@
 # Logistics & Supply Chain — ZeroShot Writing Lenses (20)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/logistics-and-supply-chain)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/logistics-supply-chain)
 
 Install the local `zs` CLI (no npm required):
 ```bash

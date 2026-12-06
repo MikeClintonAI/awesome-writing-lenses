@@ -1,6 +1,6 @@
 # Email & Outreach — ZeroShot Writing Lenses (5)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/email-and-outreach)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/email-outreach)
 
 Install the local `zs` CLI (no npm required):
 ```bash

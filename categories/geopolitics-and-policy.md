@@ -1,6 +1,6 @@
 # Geopolitics & Policy — ZeroShot Writing Lenses (20)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/geopolitics-and-policy)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/geopolitics-policy)
 
 Install the local `zs` CLI (no npm required):
 ```bash

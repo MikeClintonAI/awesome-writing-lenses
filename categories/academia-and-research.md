@@ -1,6 +1,6 @@
 # Academia & Research — ZeroShot Writing Lenses (25)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/academia-and-research)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/academia-research)
 
 Install the local `zs` CLI (no npm required):
 ```bash

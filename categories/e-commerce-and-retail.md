@@ -1,6 +1,6 @@
 # E-commerce & Retail — ZeroShot Writing Lenses (25)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/e-commerce-and-retail)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/e-commerce-retail)
 
 Install the local `zs` CLI (no npm required):
 ```bash

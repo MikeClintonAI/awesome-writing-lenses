@@ -1,6 +1,6 @@
 # Language & Localization — ZeroShot Writing Lenses (15)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/language-and-localization)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/language-localization)
 
 Install the local `zs` CLI (no npm required):
 ```bash

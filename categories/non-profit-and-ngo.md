@@ -1,6 +1,6 @@
 # Non-Profit & NGO — ZeroShot Writing Lenses (20)
 
-[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/non-profit-and-ngo)
+[← Back to all 996 lenses across 61 categories](../README.md) · [Explore interactively on zeroshot.now](https://zeroshot.now/lenses/category/non-profit-ngo)
 
 Install the local `zs` CLI (no npm required):
 ```bash
